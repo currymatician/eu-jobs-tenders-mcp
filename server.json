@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.currymatician/eu-jobs-tenders",
+  "title": "EU Jobs, ATS Career Sites & TED Tenders (via Apify MCP)",
+  "description": "Jobs from 15 ATS career sites (Personio, Greenhouse, Lever), EU TED tenders, tech-stack audits",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/eurojobdata",
+  "repository": { "url": "https://github.com/currymatician/eu-jobs-tenders-mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=eurojobdata/career-site-jobs,eurojobdata/greenhouse-ashby-lever-jobs,eurojobdata/eu-tender-calendar,eurojobdata/website-tech-seo-ai-audit,eurojobdata/app-store-intelligence",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token as a Bearer token (console.apify.com > Settings > API & Integrations). Clients with OAuth support can sign in instead. Runs bill to your Apify account.",
+          "isRequired": false,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": { "apify_token": { "description": "Apify API token", "isRequired": true, "isSecret": true } }
+        }
+      ]
+    }
+  ]
+}
