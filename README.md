@@ -1,5 +1,7 @@
 # EU Jobs, ATS Career Sites & TED Tenders — MCP server
 
+[![eurojobdata/career-site-jobs](https://apify.com/actor-badge?actor=eurojobdata/career-site-jobs)](https://apify.com/eurojobdata/career-site-jobs) [![eurojobdata/greenhouse-ashby-lever-jobs](https://apify.com/actor-badge?actor=eurojobdata/greenhouse-ashby-lever-jobs)](https://apify.com/eurojobdata/greenhouse-ashby-lever-jobs) [![eurojobdata/eu-tender-calendar](https://apify.com/actor-badge?actor=eurojobdata/eu-tender-calendar)](https://apify.com/eurojobdata/eu-tender-calendar) [![eurojobdata/website-tech-seo-ai-audit](https://apify.com/actor-badge?actor=eurojobdata/website-tech-seo-ai-audit)](https://apify.com/eurojobdata/website-tech-seo-ai-audit) [![eurojobdata/app-store-intelligence](https://apify.com/actor-badge?actor=eurojobdata/app-store-intelligence)](https://apify.com/eurojobdata/app-store-intelligence)
+
 One MCP endpoint that gives an AI agent five data tools, served by the official [Apify MCP server](https://mcp.apify.com):
 
 | Tool | What it returns |
@@ -44,5 +46,7 @@ Cursor / other JSON configs:
 Each tool is pay-per-result on Apify and bills to your own Apify account; current prices are on each tool's Store page. New Apify accounts get a monthly free usage credit.
 
 ## Registry
+
+Also listed on [Glama](https://glama.ai/mcp/connectors/io.github.currymatician/eu-jobs-tenders).
 
 Published to the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.currymatician/eu-jobs-tenders` by the workflow in `.github/workflows/publish-mcp.yml` (GitHub OIDC, no stored secrets).
