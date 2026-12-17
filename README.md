@@ -47,6 +47,6 @@ Each tool is pay-per-result on Apify and bills to your own Apify account; curren
 
 ## Registry
 
-Also listed on [Glama](https://glama.ai/mcp/connectors/io.github.currymatician/eu-jobs-tenders).
+Also listed on [Glama](https://glama.ai/mcp/connectors/io.github.currymatician/eu-jobs-tenders). Related: [EU ATS company directory](https://github.com/currymatician/eu-ats-company-directory), a free CSV of 10,000+ employers and the ATS behind their career site.
 
 Published to the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.currymatician/eu-jobs-tenders` by the workflow in `.github/workflows/publish-mcp.yml` (GitHub OIDC, no stored secrets).
